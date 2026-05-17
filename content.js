@@ -15,6 +15,7 @@
 
   // ---------------------------------------------------------------------------
   // Jungle pitch shifter (Chris Wilson, MIT) — adapted, no external deps.
+  // Source: https://github.com/cwilso/Audio-Input-Effects/blob/main/js/jungle.js
   // ---------------------------------------------------------------------------
   const delayTime = 0.1;
   const fadeTime = 0.05;
