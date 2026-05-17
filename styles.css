@@ -1,0 +1,112 @@
+#yt-pitch-shifter {
+  position: fixed;
+  right: 16px;
+  bottom: 96px;
+  z-index: 2147483647;
+  background: rgba(20, 20, 20, 0.92);
+  color: #fff;
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 120px;
+  backdrop-filter: blur(6px);
+}
+
+#yt-pitch-shifter.ytps-collapsed > *:not(.ytps-collapse) {
+  display: none;
+}
+
+#yt-pitch-shifter.ytps-collapsed {
+  min-width: 0;
+  padding: 4px 6px;
+}
+
+#yt-pitch-shifter .ytps-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.7;
+}
+
+#yt-pitch-shifter .ytps-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#yt-pitch-shifter .ytps-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: #2b2b2b;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#yt-pitch-shifter .ytps-btn:hover {
+  background: #3d3d3d;
+}
+
+#yt-pitch-shifter .ytps-btn:active {
+  background: #555;
+}
+
+#yt-pitch-shifter .ytps-value {
+  min-width: 34px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+#yt-pitch-shifter .ytps-value.ytps-pos {
+  color: #6ee7b7;
+}
+
+#yt-pitch-shifter .ytps-value.ytps-neg {
+  color: #fca5a5;
+}
+
+#yt-pitch-shifter .ytps-reset {
+  background: transparent;
+  color: #bbb;
+  border: 1px solid #444;
+  border-radius: 4px;
+  font-size: 11px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+#yt-pitch-shifter .ytps-reset:hover {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+#yt-pitch-shifter .ytps-collapse {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+#yt-pitch-shifter .ytps-collapse:hover {
+  color: #fff;
+}
