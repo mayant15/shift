@@ -4,6 +4,8 @@ A tiny Firefox extension that transposes YouTube audio up or down in **semitone*
 intervals, *without* changing the playback speed. Made for playing along with
 songs on guitar when you don't feel like retuning.
 
+> Except this little note, the entirety of this is AI-generated. It's working for me so far, but no guarantees.
+
 ## Install (temporary, for development)
 
 1. Open Firefox and go to `about:debugging#/runtime/this-firefox`.
